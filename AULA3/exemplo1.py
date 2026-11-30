@@ -1,8 +1,7 @@
-idade = int (input('Digite sua idade: '))
-
+nome = "Joaquim"
+email = "joaquim@gmail.com"
+idade = 34
 if idade >= 18:
-    print('Maior de idade')
+    print("Maior de idade")
 else:
-    print('Menor de idade')
-
-print('Fim do programa')
+    print("Menor de idade")
